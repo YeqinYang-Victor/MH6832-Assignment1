@@ -28,8 +28,8 @@ This repository implements and compares three reinforcement learning / dynamic p
 Clone the repository and install dependencies in a clean virtual environment (or conda environment):
 
 ```bash
-git clone <YOUR_GITHUB_REPO_URL>
-cd mh6832-assignment1
+git clone https://github.com/YeqinYang-Victor/MH6832-Assignment1.git
+cd MH6832-Assignment1
 python3 -m venv .venv
 source .venv/bin/activate        # On Windows: .venv\Scripts\activate
 pip install -r requirements.txt
